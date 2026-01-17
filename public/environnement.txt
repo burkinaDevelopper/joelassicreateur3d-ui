@@ -1,17 +1,21 @@
 APP_NAME='JOELASSI-CREATEUR3D'
 APP_ENV=local
 # APP_ENV=production
-APP_KEY=base64:GpLioeKNl7UNoVwSyNQypbGc6OHVv8ftYAMebV+itLU=
+APP_KEY=base64:tzSQf4gwlUQIZxzLnivkIScgB4n//9g+7MSeG9aFljk=
 APP_DEBUG=true
 # APP_DEBUG=false
-DEBUGBAR_ENABLED=true
-# DEBUGBAR_ENABLED=false
+# DEBUGBAR_ENABLED=true
+DEBUGBAR_ENABLED=false
 APP_TIMEZONE=UTC
-APP_URL=http://127.0.0.1:8000
-# APP_URL=https://www.joelassicreateur3D.com
+# APP_URL=http://api.local.test
+# VITE_API_URL=http://api.local.test
+
+APP_URL=https://www.joelassicreateur3d.com
+
+VITE_API_URL=https://www.joelassicreateur3d.com
 
 
-#a faire aussi dans le hook baseUrl import.meta.env.VITE_APP_NAME
+#a faire aussi dans le hook baseUrl
 
 APP_LOCALE=fr
 APP_FALLBACK_LOCALE=fr
@@ -37,8 +41,10 @@ DB_PORT=3306
 
 DB_DATABASE=laravel_react
 DB_USERNAME=root
-DB_PASSWORD=
-
+DB_PASSWORD=secret
+# DB_DATABASE=c2253344c_joelassi
+# DB_USERNAME=c2253344c_joelassi
+# DB_PASSWORD=B21i02oMXs?-
 
 SESSION_DRIVER=database
 SESSION_LIFETIME=120
@@ -46,9 +52,10 @@ SESSION_ENCRYPT=false
 SESSION_PATH=/
 SESSION_DOMAIN=null
 
+
 BROADCAST_CONNECTION=log
 FILESYSTEM_DISK=public
-QUEUE_CONNECTION=database
+QUEUE_CONNECTION=redis
 
 CACHE_STORE=database
 CACHE_PREFIX=
@@ -66,7 +73,7 @@ REDIS_PORT=6379
 # MAIL_USERNAME=null
 # MAIL_PASSWORD=null
 MAIL_SCHEME=null
-MAIL_FROM_ADDRESS="hello@example.com"
+MAIL_ENCRYPTION=null
 MAIL_FROM_NAME="${APP_NAME}"
 
 MAIL_MAILER=smtp
@@ -75,6 +82,13 @@ MAIL_HOST=sandbox.smtp.mailtrap.io
 MAIL_PORT=2525
 MAIL_USERNAME=60d0efe3acfef8
 MAIL_PASSWORD=3af3eefd03a53e
+MAIL_FROM_ADDRESS="hello@example.com"
+
+# MAIL_HOST=mail.joelassicreateur3d.com
+# MAIL_PORT=465
+# MAIL_USERNAME=joelassicreateur3d.net@joelassicreateur3d.com
+# MAIL_PASSWORD=41451886Eric
+# MAIL_FROM_ADDRESS="joelassicreateur3d.net@joelassicreateur3D.com"
 
 
 AWS_ACCESS_KEY_ID=
@@ -86,6 +100,9 @@ AWS_USE_PATH_STYLE_ENDPOINT=false
 VITE_APP_NAME="${APP_NAME}"
 
 
+RECAPTCHA_SITE_KEY=6Lf2DbwqAAAAAFPodLNVFqzD-YE5ETl2r2PwgDVn
+RECAPTCHA_SECRET_KEY=6Lf2DbwqAAAAAA8h80Eb0Ihkl2z76j0cJs-EuX3P
+
 
 SOCIAL_FACEBOOK=https://web.facebook.com/joelassicreateur3d
 SOCIAL_YOUTUBE=https://www.youtube.com/c/JoelAssiCréateur3D
@@ -93,4 +110,12 @@ SOCIAL_TIKTOK=https://www.tiktok.com/@joelassicreateur.3d
 SOCIAL_EMAIL="ericassi159@gmail.com"
 SOCIAL_INSTAGRAM=https://www.instagram.com/joel_assi_createur_3d
 SOCIAL_NUMBER="+212 609 624765"
+
+
+VITE_SOCIAL_FACEBOOK=https://web.facebook.com/joelassicreateur3d
+VITE_SOCIAL_YOUTUBE=https://www.youtube.com/c/JoelAssiCréateur3D
+VITE_SOCIAL_TIKTOK=https://www.tiktok.com/@joelassicreateur.3d
+VITE_SOCIAL_EMAIL="ericassi159@gmail.com"
+VITE_SOCIAL_INSTAGRAM=https://www.instagram.com/joel_assi_createur_3d
+VITE_SOCIAL_NUMBER="+212 609 624765"
 

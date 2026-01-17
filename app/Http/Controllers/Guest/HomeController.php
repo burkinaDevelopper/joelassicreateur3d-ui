@@ -14,8 +14,6 @@ use App\Models\{
 };
 use Illuminate\Http\Request;
 use App\Http\Controllers\Controller;
-use Illuminate\Support\Facades\Cookie;
-
 
 
 class HomeController extends Controller
@@ -32,8 +30,6 @@ class HomeController extends Controller
         $demoLesson=DemoLessonHome::inRandomOrder()->limit(3)->get();
         $certification=CertificationHome::inRandomOrder()->limit(1)->first();
         $studentImg=StudentHome::inRandomOrder()->limit(8)->get();
-       
-    
         $data=[
             'bg'=>$bg,
             'video'=>$video,

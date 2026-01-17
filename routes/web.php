@@ -27,12 +27,6 @@ use App\Http\Controllers\Guest\{
 use App\Http\Controllers\{
     NewspaperController,
 };
-use App\Http\Controllers\Api\CoursController;
-
-
-Route::middleware(['nocors'])->prefix('api')->group(function () {
-    Route::get('/global-data', CoursController::class);
-});
 
 Route::middleware(['auth', 'role'])->group(function () {
     Route::resource('/homeimage', ImageHomeController::class)->only([

@@ -25,8 +25,8 @@ interface Items{
 interface PropsDatas{
     bg:Items;
     video:Items;
-    mentor:Items;
     banner:Items;
+    mentor:Items;
     demoLesson:Items[];
     certification:Items;
     studentImg:Items[];

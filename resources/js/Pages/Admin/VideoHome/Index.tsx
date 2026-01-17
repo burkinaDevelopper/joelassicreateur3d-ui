@@ -91,7 +91,7 @@ return (
                             {progress && (
                                 <Progress value={progress.percentage} className="w-[100%]" />
                             )}
-                            <Button type='submit' disabled={processing}>Envoyer</Button>
+                            <Button type='submit' disabled={videos.length > 0 || !data.video || processing }>Envoyer</Button>
                         </form>
                     </CardContent>
                 </Card>

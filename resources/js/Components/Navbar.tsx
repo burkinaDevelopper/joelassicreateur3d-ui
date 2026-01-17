@@ -1,31 +1,42 @@
 import {
     Menubar,
     MenubarContent,
-   
     MenubarMenu,
     MenubarRadioGroup,
     MenubarRadioItem,
-
     MenubarTrigger,
   } from "@/Components/ui/menubar"
   import {ChevronDown } from 'lucide-react';
 import { Link, usePage } from "@inertiajs/react"
 import React, { useEffect, useState } from "react";
+import axios from 'axios';
+import useBaseUrl from "@/hooks/useBaseUrl";
 
-
-
-interface Cours{
+interface Pros{
   id:string;
   title:string;
-  slug:string;
+  slug: string;
 }
-interface PropsSocialType{
-  memoizedCourse: Cours[],
+interface Cours{
+  cours:Pros[];
 }
   
-const Navbar:React.FC<PropsSocialType> = ({memoizedCourse}) => {
+const Navbar = () => {
 
+  const [datas, setDatas] = useState<Pros[] | null>([]);
+  const baseUrl=useBaseUrl();
+ 
+  useEffect(()=>{
+    axios.get(baseUrl)
+    .then(function (response) {
+      setDatas(response.data.coures);
+    })
+    .catch(function (error) {
+      console.log(error);
+    })
+  },[]);
     const {url,props}=usePage<any>();
+    
     
     return (
       <Menubar>
@@ -48,9 +59,9 @@ const Navbar:React.FC<PropsSocialType> = ({memoizedCourse}) => {
           <MenubarTrigger>COURS <ChevronDown /></MenubarTrigger>
           <MenubarContent>
             <MenubarRadioGroup value={props?.cours?.slug}>
-              {memoizedCourse && memoizedCourse.map((cour,index)=>(
+              {datas && datas.map((cour,index)=>(
               <MenubarRadioItem key={index} value={cour.slug== props?.cours?.slug ?cour.slug:''}>
-                <Link className=" uppercase" href={`/cours/${cour.slug}`}>{cour.title}</Link>
+                <Link className="uppercase" href={`/cours/${cour.slug}`}>{cour.title}</Link>
               </MenubarRadioItem>
               ))}
               {/* <MenubarRadioItem value="benoit">Benoit</MenubarRadioItem>

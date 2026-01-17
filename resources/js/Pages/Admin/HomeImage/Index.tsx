@@ -84,7 +84,7 @@ const Index:React.FC<ProposImageType> = ({images}) => {
                     {progress && (
                                  <Progress value={progress.percentage} className="w-[100%]" />
                     )}
-                    <Button type='submit' className='my-2' disabled={!data.image || processing}>Envoyer</Button>
+                    <Button type='submit' className='my-2' disabled={!data.image || images.length > 0 || processing}>Envoyer</Button>
                     </form>
                    
                 </CardContent>

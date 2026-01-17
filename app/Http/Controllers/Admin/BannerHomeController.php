@@ -22,7 +22,7 @@ class BannerHomeController extends Controller
         $data=[
             'images'=>$images,
         ];
-        return Inertia::render('Admin/HomeBanner/Index',$data); 
+        return Inertia::render('Admin/HomeBanner/Index',$data);
     }
 
     /**
@@ -105,6 +105,6 @@ class BannerHomeController extends Controller
         Storage::delete($image->thumbnail_path);
         $image->delete();
         $message=$title->name." supprimer avec success";
-        return redirect()->route('homeimage.index')->withSuccess($message);
+        return redirect()->route('homebanner.index')->withSuccess($message);
     }
 }
