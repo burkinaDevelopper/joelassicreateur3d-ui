@@ -1,0 +1,20 @@
+{
+  "nav": {
+    "dashboards": {
+      "dashboards": "Dashboards",
+      "home": "Home",
+      "bgimage": "Background Image",
+      "bgvideo": "Background Video",
+      "galeryjoel": "Galery Joel",
+      "galeryetudiant": "Galery Etudiant",
+      "formation": "Formation",
+      "shop": "Shop",
+      "apprenant": "Learner"
+    },
+    "settings": {
+      "settings": "Settings",
+      "general": "General",
+      "appearance": "Appearance"
+    }
+  }
+}
